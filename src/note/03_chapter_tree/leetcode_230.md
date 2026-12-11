@@ -1,5 +1,5 @@
 ---
-title: leecode 230. 二叉搜索树中第 K 小的元素
+title: leetcode 230. 二叉搜索树中第 K 小的元素
 order: 2
 ---
 

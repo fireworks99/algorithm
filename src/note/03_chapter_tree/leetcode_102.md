@@ -1,5 +1,5 @@
 ---
-title: leecode 102. 二叉树的层序遍历
+title: leetcode 102. 二叉树的层序遍历
 order: 1
 ---
 

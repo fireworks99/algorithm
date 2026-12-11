@@ -1,5 +1,5 @@
 ---
-title: leecode 215. 数组中的第K个最大元素
+title: leetcode 215. 数组中的第K个最大元素
 order: 3
 ---
 
