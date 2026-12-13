@@ -9,7 +9,9 @@ export default sidebar({
       children: [
         '01_chapter_computational_complexity/', // 这里结尾需要添加'/'表示目录
         '02_chapter_data_structure/', 
-        '03_chapter_tree/'
+        '03_chapter_tree/',
+        '04_chapter_heap/',
+        '05_chapter_graph/'
       ],
     },
   ],

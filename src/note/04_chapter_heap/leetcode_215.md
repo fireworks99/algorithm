@@ -1,6 +1,6 @@
 ---
 title: leetcode 215. 数组中的第K个最大元素
-order: 3
+order: 1
 ---
 
 ## 问题
