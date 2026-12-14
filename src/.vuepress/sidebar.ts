@@ -11,7 +11,8 @@ export default sidebar({
         '02_chapter_data_structure/', 
         '03_chapter_tree/',
         '04_chapter_heap/',
-        '05_chapter_graph/'
+        '05_chapter_graph/',
+        '06_chapter_search/'
       ],
     },
   ],
