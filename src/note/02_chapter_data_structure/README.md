@@ -2,7 +2,7 @@
 title: 2. 数据结构
 dir:
   order: 2
-  expanded: true
+  expanded: false
 index: false
 ---
 

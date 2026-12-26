@@ -2,7 +2,7 @@
 title: 4. 堆
 dir:
   order: 4
-  expanded: true
+  expanded: false
 index: false
 ---
 

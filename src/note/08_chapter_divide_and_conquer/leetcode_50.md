@@ -7,11 +7,11 @@ order: 1
 
 [题目链接](https://leetcode.cn/problems/powx-n/description/)
 
-实现 [pow(*x*, *n*)](https://www.cplusplus.com/reference/valarray/pow/) ，即计算 `x` 的整数 `n` 次幂函数（即，\(x^n\)）。
+实现 [pow(*x*, *n*)](https://www.cplusplus.com/reference/valarray/pow/) ，即计算 `x` 的整数 `n` 次幂函数（即，$x^n$）。
 
 ## 思路
 
-**分治**实现**快速幂**，需要注意幂可能为负值，此时运用 \(a^{-n} = \frac{1}{a^n}\) ，另外注意如果幂是int里最小负值，即\(-2^{31}\)，那么转为正数会超出int范围，改用long。
+**分治**实现**快速幂**，需要注意幂可能为负值，此时运用 $a^{-n} = \frac{1}{a^n}$ ，另外注意如果幂是int里最小负值，即$-2^{31}$，那么转为正数会超出int范围，改用long。
 
 ## Code
 
