@@ -14,6 +14,7 @@ export default sidebar({
         '05_chapter_graph/',
         '06_chapter_search/',
         '07_chapter_sort/',
+        '08_chapter_divide_and_conquer'
       ],
     },
   ],
